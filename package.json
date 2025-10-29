@@ -1,0 +1,39 @@
+{
+  "name": "system-scanner",
+  "version": "1.0.0",
+  "description": "系统环境扫描工具",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "build-win": "electron-builder --win",
+    "build-mac": "electron-builder --mac",
+    "build-linux": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "com.yourname.system-scanner",
+    "productName": "系统环境扫描工具",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "scanner.js",
+      "renderer.js",
+      "index.html",
+      "styles.css",
+      "package.json",
+      "node_modules/**/*"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^28.3.3",
+    "electron-builder": "^24.13.3"
+  },
+  "dependencies": {
+    "systeminformation": "^5.27.11"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

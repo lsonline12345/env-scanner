@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>系统环境扫描工具</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🖥️ 系统环境扫描工具</h1>
+            <p>一键扫描，了解你的电脑环境</p>
+        </header>
+
+        <main>
+            <div class="scan-section">
+                <button id="scan-btn" class="scan-button">
+                    🔍 开始扫描
+                </button>
+                <div id="loading" class="loading hidden">
+                    <div class="spinner"></div>
+                    <span>正在扫描系统环境...</span>
+                </div>
+            </div>
+
+            <div id="results" class="results hidden">
+                <div class="results-header">
+                    <h2>📋 扫描报告</h2>
+                    <button id="export-btn" class="export-button">📥 导出报告</button>
+                </div>
+                
+                <div id="results-content" class="results-content">
+                    <!-- 扫描结果将在这里动态生成 -->
+                </div>
+            </div>
+
+            <div id="error" class="error hidden">
+                <p>❌ 扫描失败，请重试</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>系统环境扫描工具 v1.0 | 技术平权实践</p>
+        </footer>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
