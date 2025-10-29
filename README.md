@@ -13,9 +13,10 @@
 - 🛠️ 开发工具检测 (Node.js, Python, Docker, Git等)  
 - 🤖 AI/数据科学环境检查
 - 🌐 网络与数据库工具识别
+![输入图片说明](SCAN.jpg)
 
+![输入图片说明](SCAN2.jpg)
 ## 快速开始
-
 ```bash
 # 下载代码后运行
 npm install
